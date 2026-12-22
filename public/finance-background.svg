@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" fill="none">
+  <defs>
+    <linearGradient id="wash" x1="1200" y1="0" x2="500" y2="1000" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#DDF5EC" stop-opacity=".76"/>
+      <stop offset=".52" stop-color="#EEF7F7" stop-opacity=".48"/>
+      <stop offset="1" stop-color="#F4F7FB" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="leaf" x1="1170" y1="330" x2="1490" y2="790" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8FCFB5" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#57A884" stop-opacity=".035"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#wash)" d="M673 0h927v1100H224C538 876 730 694 755 498 776 333 639 162 673 0Z"/>
+  <circle cx="1285" cy="247" r="151" stroke="#69B38C" stroke-opacity=".09" stroke-width="2"/>
+  <circle cx="1285" cy="247" r="113" stroke="#69B38C" stroke-opacity=".08" stroke-width="2"/>
+  <circle cx="1285" cy="247" r="74" stroke="#69B38C" stroke-opacity=".07" stroke-width="2"/>
+  <path d="M1060 895c104-180 217-301 362-365m-246 365c41-137 130-258 246-365m-151 365c1-111 58-232 151-365m-43 365c-41-91-28-211 43-365" stroke="#4E9D78" stroke-opacity=".14" stroke-width="3" stroke-linecap="round"/>
+  <path fill="url(#leaf)" d="M1087 781c-77-6-127-42-143-108 75-4 127 31 143 108Zm47-83c-62-53-81-111-53-174 61 48 81 107 53 174Zm75-53c-23-76-9-136 43-180 26 73 12 135-43 180Zm85 9c20-76 64-119 132-128-15 76-59 120-132 128Zm-149 197c-75 22-135 9-180-42 73-25 135-12 180 42Zm135-117c64-46 125-53 181-19-58 52-120 58-181 19Zm-216 172c-68 39-129 39-182 1 66-39 127-40 182-1Zm291-49c49-61 106-83 171-62-47 63-104 85-171 62Z"/>
+</svg>
